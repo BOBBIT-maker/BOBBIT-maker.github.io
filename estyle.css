@@ -1,0 +1,1005 @@
+body{
+    background-color: black;
+    /*ESTILO CSS DE LA PAGINA INICIO*/
+}
+.im1{
+    height: 90px;
+    width: 230px;
+    
+}
+.divisor1{
+    height: 60px;
+    width: 4px;
+    background-color: #cf0060;
+    position: absolute;
+    left: 20%;
+    top: 2.5%;
+       
+}
+
+
+
+.BTN{
+position: absolute;
+padding:10px 15px ;
+border: none;
+left: 30%;
+top: 4.5%;
+outline: none;
+background-color: transparent ;
+color: white;
+cursor: pointer;
+ border-radius: 10%;
+ overflow: hidden;
+ transition: box-shadow 0.7s ease;
+ text-decoration: none;
+ font-family: monospace;
+ font-size: large;
+}
+.BTN:hover{
+    box-shadow: 0 0 20px rgb(164, 216, 240);
+}  
+
+
+.BTN2{
+position: absolute;
+padding:10px 15px ;
+border: none;
+left: 40%;
+top: 4.5%;
+outline: none;
+background-color: transparent ;
+color: white;
+cursor: pointer;
+ border-radius: 10%;
+ overflow: hidden;
+ transition: box-shadow 0.7s ease;
+ text-decoration: none;
+ font-family: monospace;
+ font-size: large;
+}
+.BTN2:hover:hover{
+    box-shadow: 0 0 20px rgb(164, 216, 240);
+}  
+.BTN3{
+position: absolute;
+padding:10px 15px ;
+border: none;
+left: 50%;
+top: 4.5%;
+outline: none;
+background-color: transparent ;
+color: white;
+cursor: pointer;
+ border-radius: 10%;
+ overflow: hidden;
+ transition: box-shadow 0.7s ease;
+ text-decoration: none;
+ font-family: monospace;
+ font-size: large;
+}
+
+ 
+.BTN3:hover{
+    box-shadow: 0 0 20px rgb(164, 216, 240);
+}  
+
+ 
+.im2{ 
+
+text-align: center;
+
+}
+
+.box{
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0));
+    height: 360px;
+    width: 400px;
+    border:transparent;
+    border-radius: 10px;
+    position: absolute;
+    margin: 0px;
+    padding: 5px 5px 5px 5px;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    box-shadow: 0 8px 32px rgba(255, 255, 255, 0.37);;
+
+ 
+
+
+}
+
+
+
+
+.parrafo1{
+    position: absolute;
+    font-size:110%;
+    color: whitesmoke;
+    text-align: justify;
+margin: 0px 30px;
+    display:flex ;
+    font-size: small;
+   
+
+
+}
+.imtext1{
+    position: absolute;
+    left: 1%;
+height: 220px;
+    width: 350px;
+    display: flex;
+    border-radius: 5%;
+    
+   
+}
+.box2{
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0));
+    height: 360px;
+    width: 400px;
+    border:transparent;
+    border-radius: 10px;
+    position: absolute;
+    margin: 0px;
+    padding: 5px 5px 5px 5px;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    box-shadow: 0 8px 32px rgba(255, 255, 255, 0.37);;
+    left: 35%;
+   
+ 
+
+
+}
+
+
+
+.parrafo2{
+    position: absolute;
+    font-size:110%;
+    color: whitesmoke;
+    text-align: justify;
+margin: 0px 30px;
+    display:flex ;
+    font-size: small;
+   
+
+
+}
+.imtext2{
+    position: absolute;
+    left: 1%;
+height: 220px;
+    width: 350px;
+    display: flex;
+    border-radius: 5%;
+    
+   
+}
+
+.box3{
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0));
+    height: 360px;
+    width: 400px;
+    border:transparent;
+    border-radius: 10px;
+    position: absolute;
+    margin: 0px;
+    padding: 5px 5px 5px 5px;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    box-shadow: 0 8px 32px rgba(255, 255, 255, 0.37);;
+    left: 70%;
+   
+ 
+
+
+}
+
+
+
+.parrafo3{
+    position: absolute;
+    font-size:110%;
+    color: whitesmoke;
+    text-align: justify;
+margin: 0px 30px;
+    display:flex ;
+    font-size: small;
+   
+
+
+}
+.imtext3{
+    position: absolute;
+    left: 1%;
+height: 220px;
+    width: 350px;
+    display: flex;
+    border-radius: 5%;
+    
+   
+}
+.container{
+    perspective: 150px;
+    width: 300px;
+    height: 180px;
+    position: relative;
+    left: 40%;
+}
+.tarjeta{
+    width: 50px;
+    height: 80px;
+    background-color: #442222;
+    font-size: 40px;
+    position: absolute;
+    top: 35px;
+    left: 125px;
+    border-radius: 8px;
+    text-align: center;
+    cursor: pointer;
+    animation: carrusel 8s linear infinite;
+}
+
+@keyframes carrusel {
+    from{
+        transform: rotateY(360deg) translateZ(100px);
+        z-index: 10;
+        opacity: 0.9;
+    }
+    50%{
+        z-index: -10;
+    }
+    to{
+        transform: rotateY(0deg) translateZ(100px);
+        z-index: 10;
+    }
+}
+
+.tarjeta h3{
+    color: white;
+    font-size: 5px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin-top: 70px;
+    background-color: #cf0060;
+}
+
+#DUCTOS{
+    background-image: url(DUCTOS.jpg) ;
+    background-size:  cover;
+    animation-delay: -1S;
+}
+
+#AIREACONDICIONADO{
+    background-image: url(IMAGEN3.jpg) ;
+    background-size:  cover;
+    animation-delay: -2S;
+}
+#VENTILACION{
+    background-image: url(EXTRACCION.jpg) ;
+    background-size:  cover;
+    animation-delay: -3S;
+}
+#CALEFACCION{
+    background-image: url(CALEF.jpg) ;
+    background-size:  cover;
+    animation-delay: -4S;
+}
+#REFRIGERACION{
+    background-image: url(REFRIGERACION.jpg) ;
+    background-size:  cover;
+    animation-delay: -5S;
+}
+#AGUAHELADA{
+    background-image: url(HELADA.jpg) ;
+    background-size:  cover;
+    animation-delay: -6S;
+}
+
+#CAMARASFRIAS{
+    background-image: url(CAMARASF.webp) ;
+    background-size:  cover;
+    animation-delay: -7S;
+}
+#CAMPANAS{
+    background-image: url(CAMPANAS.jpg) ;
+    background-size:  cover;
+    animation-delay: -8S;
+}
+#EXTRAC{
+    background-image: url(EXTRACCION.jpg) ;
+    background-size:  cover;
+    animation-delay: -9S;
+}
+.contacto{
+    display: none;
+}
+
+.contacto{
+    display: block;
+    position: fixed;
+    right: 30px;
+    bottom: 5px;
+    z-index: 1;
+    
+  
+   
+}
+
+.icon{
+    width: 100px;
+    height: 100px;
+    transition: box-shadow 0.7s ease;
+}
+.icon:hover{
+    box-shadow: 0 0 30px rgb(143, 241, 195);
+    border-radius: 150px;
+}  
+/*ESTILO CSS DE LA PAGINA NOSOTROS*/
+.imgtrans{
+
+    margin: 6rem;
+    height: 20rem;
+    width: 36rem;
+    background-size: 100% 100% ;
+    box-shadow: 5px 5px 10px grey;
+    animation: slider1 13s linear infinite;
+    border-radius: 10px;
+}
+
+@keyframes slider1{
+
+    0% {
+        background-image: url(IMAGEN1.jpg);
+
+    }
+    30% {
+        background-image: url(IMAGEN5.jpg);
+
+    }
+    60% {
+        background-image: url(IMAGEN2.jpg);
+
+    }
+    80% {
+        background-image: url(IMAGEN7.jpg);
+
+    }
+    100% {
+        background-image: url(IMAGEN8.jpg);
+
+    }
+}
+.tex1{
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0));
+    height: 200px;
+    width: 700px;
+    border:transparent;
+    border-radius: 10px;
+    position: absolute;
+    margin: 0px;
+    padding: 5px 5px 5px 5px;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    box-shadow: 0 8px 32px rgba(250, 109, 208, 0.60);
+    left: 48%;
+    top: 45%;
+
+ 
+
+
+}
+
+
+
+
+.Nosotros{
+    position: relative;
+    font-size:110%;
+    color: whitesmoke;
+    text-align: justify;
+margin: 0px 30px;
+    display:flex ;
+    font-size: large;
+   
+font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
+}
+.imgtrans2{
+
+    margin: 6rem;
+    height: 20rem;
+    width: 36rem;
+    background-size: 100% 100% ;
+    box-shadow: 5px 5px 10px rgb(234, 132, 132);
+    animation: slider 13s linear infinite;
+    border-radius: 10px;
+   position: relative;
+   left: 50%;
+
+
+}
+
+@keyframes slider{
+
+    0% {
+        background-image: url(SLID2.jpg);
+
+    }
+    30% {
+        background-image: url(SLID22.jpg);
+
+    }
+    60% {
+        background-image: url(SLID23.jpg);
+
+    }
+    80% {
+        background-image: url(SLID24.jpg);
+
+    }
+    100% {
+        background-image: url(SLID25.jpg);
+
+    }
+}
+.tex2{
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0));
+    height: 100px;
+    width: 700px;
+    border:transparent;
+    border-radius: 10px;
+    position: absolute;
+    margin: 0px;
+    padding: 5px 5px 5px 5px;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    box-shadow: 0 8px 32px rgba(149, 238, 180, 0.6);
+    left: 7%;
+    top: 105%;
+
+ 
+
+
+}
+
+
+
+
+.mision{
+    position: relative;
+    font-size:110%;
+    color: whitesmoke;
+   margin: 0px 30px;
+    display:flex ;
+    font-size: large;
+    left: 40%;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+   
+
+
+}
+
+.Nosotros2{
+    position: relative;
+    font-size:110%;
+    color: whitesmoke;
+    text-align: justify;
+margin: 0px 30px;
+    display:flex ;
+    font-size: large;
+   
+font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
+}
+
+.vision{
+    position: relative;
+    font-size:110%;
+    color: whitesmoke;
+   margin: 0px 30px;
+    display:flex ;
+    font-size: large;
+    left: 40%;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+   
+
+
+}
+.tex3{
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0));
+    height: 100px;
+    width: 700px;
+    border:transparent;
+    border-radius: 10px;
+    position: absolute;
+    margin: 0px;
+    padding: 5px 5px 5px 5px;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    box-shadow: 0 8px 32px rgba(246, 224, 151, 0.6);
+    left: 7%;
+    top: 125%;
+
+ 
+
+
+}
+.Nosotros3{
+    position: relative;
+    font-size:110%;
+    color: whitesmoke;
+    text-align: justify;
+margin: 0px 30px;
+    display:flex ;
+    font-size: large;
+   
+font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
+}
+.clientes{
+    background: linear-gradient(135deg, rgba(0, 0, 0, 0.87), rgb(242, 235, 235), rgba(0, 0, 0, 0.87));
+    height: 60px;
+    width: 700px;
+    border:transparent;
+    border-radius: 0px;
+    position: absolute;
+    margin: 0px;
+    padding: 0px 0px 0px 0px;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(2px);
+    border:  1px solid rgba(255, 255, 255, 0.18)nsparent;
+   
+    left: 30%;
+    top: 150%;
+
+
+ 
+
+
+}
+.texclientes{
+text-align: center;
+font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
+}
+.clien{
+
+    margin: 100px auto;
+    width: 100%;
+    border: 1px solid ;
+    display: flex;
+   overflow-x: auto;
+
+}
+
+.clien::-webkit-scrollbar{
+    display: none;
+}
+.group{
+
+    display: flex;
+    align-items:center ;
+    justify-content: center;
+    gap:1em;
+    animation: spin 10s infinite linear;
+    padding-right: 1em;
+}
+.card{
+    flex: 0 0 5em;
+    height: 6em;
+    padding: 1em;
+    background: transparent;
+    font-size: 3rem;
+    border-radius: .2em;
+    text-align: center;
+    align-content: center;
+
+
+
+}
+@keyframes spin{
+    from {translate: 0;}
+    to{translate: -100%;}
+}
+.cl2{
+    height: 350px;
+    width: 350px;
+}
+.cl3{
+    height: 350px;
+    width: 350px;
+}
+.cl4{
+    height: 350px;
+    width: 350px;
+}
+.cl5{
+    height: 350px;
+    width: 350px;
+    top: 10px;
+    
+}
+.cl6{
+    height: 350px;
+    width: 350px;
+    
+}
+.cl7{
+    height: 350px;
+    width: 350px;
+    
+}
+.cl8{
+    height: 350px;
+    width: 350px;
+    
+}
+.proyectos{
+    background: linear-gradient(200deg, rgb(0, 0, 0), rgb(248, 247, 247), rgba(0, 0, 0, 0.87));
+    height: 60px;
+    width: 700px;
+    border:transparent;
+    border-radius: 0px;
+    position: absolute;
+    margin: 0px;
+    padding: 0px 0px 0px 0px;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(2px);
+    border:  1px solid rgba(255, 255, 255, 0.18)nsparent;
+   
+    left: 30%;
+    top: 200%;
+
+
+ 
+
+
+}
+.texproyectos{
+text-align: center;
+font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
+
+}
+.boxn1{
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0));
+    height: 360px;
+    width: 400px;
+    border:transparent;
+    border-radius: 10px;
+    position: absolute;
+    margin: 0px;
+    padding: 5px 5px 5px 5px;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    box-shadow: 0 8px 32px rgba(255, 255, 255, 0.37);;
+
+  left: 5%;
+
+
+}
+
+
+
+
+.parrafon1{
+    position: absolute;
+    font-size:110%;
+    color: whitesmoke;
+    text-align: justify;
+margin: 0px 30px;
+    display:flex ;
+    font-size: medium;
+   font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+
+}
+.parrafon11{
+    position: absolute;
+    font-size:110%;
+    color: rgb(207, 245, 153);
+    text-align: center;
+margin: 0px 0px;
+    display:flex ;
+    font-size: medium;
+   font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+   top: 320px;
+   text-decoration: none;
+
+
+}
+.boxn2{
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0));
+    height: 360px;
+    width: 400px;
+    border:transparent;
+    border-radius: 10px;
+    position: absolute;
+    margin: 0px;
+    padding: 5px 5px 5px 5px;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    box-shadow: 0 8px 32px rgba(255, 255, 255, 0.37);
+    left: 35%;
+
+ 
+
+
+}
+
+
+
+
+.parrafon2{
+    position: absolute;
+    font-size:110%;
+    color: whitesmoke;
+    text-align: justify;
+margin: 0px 30px;
+    display:flex ;
+    font-size: medium;
+   font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+
+}
+.parrafon12{
+    position: absolute;
+    font-size:110%;
+    color: rgb(207, 245, 153);
+    text-align: center;
+margin: 0px 0px;
+    display:flex ;
+    font-size: medium;
+   font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+   top: 320px;
+   text-decoration: none;
+
+
+}
+.boxn3{
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0));
+    height: 360px;
+    width: 400px;
+    border:transparent;
+    border-radius: 10px;
+    position: relative;
+    margin: 0px;
+    padding: 5px 5px 5px 5px;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    box-shadow: 0 8px 32px rgba(255, 255, 255, 0.37);
+    left: 65%;
+
+ 
+
+
+}
+
+
+
+
+.parrafon3{
+    position: absolute;
+    font-size:110%;
+    color: whitesmoke;
+    text-align: justify;
+margin: 0px 30px;
+    display:flex ;
+    font-size: medium;
+   font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+
+}
+.parrafon13{
+    position: absolute;
+    font-size:110%;
+    color: rgb(207, 245, 153);
+    text-align: center;
+margin: 0px 0px;
+    display:flex ;
+    font-size: medium;
+   font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+   top: 320px;
+   text-decoration: none;
+
+
+}
+.derech{
+    color: white;
+   font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: x-small;
+    text-align: center;
+}
+.reserv{
+   
+    position: absolute;
+    left: 38%;
+
+}
+/*ESTILO CSS DE LA PAGINA SERVICIOS*/
+
+.ct{
+  width: 600px;
+  height: 300px;
+  margin: 0 auto;
+  margin-top: 50px;
+  background-image: url(TRACE.jpg);
+  background-size: cover;
+  background-position: center;
+  position: absolute;
+  overflow: hidden;
+  left: 10px;
+  text-align: center;
+   }
+
+.ct:hover::before{
+    transform: translateY(0);
+}
+.ct::before{
+    content:   "CALCULOS TERMICOS : Lo generamos por medio de un software especializado de una de las industrias más reconocidas en el rubro del aire acondicionado como lo es Trane, con el uso de TRACE 3D PLUS, podemos calcular un factor térmico para poder seleccionar con exactitud el tonelaje necesario para un recinto. Este software nos permite tomar el clima de una de las páginas oficiales de la Nasa según la ubicación del local a calcular ofrciendo: Calculo con diferentes sistemas de aire acondicionado, como expansión directa, sistemas VRF, agua helada, Water Soure, etc. Estudio psicometrico. Calculo de tonelage por refrigerante y agua helada en galones por minuto. Estudio de CFM'S por cantidad y velocidad del flujo. Ademas nuestros ingenieros están capacitados para poder hacer uso del software gracias a cursos tomados directamente con proveedores de TRANE.";
+    font-size: 1rem;
+    color: white;
+    background-color: #16456198;
+    position: absolute;
+    inset: 0;
+    display: grid;
+    place-items: center;
+    transform: translateY(100%);
+    transition: 0.3S;
+}
+
+
+
+.ct2{
+  width: 600px;
+  height: 300px;
+  margin: 0 auto;
+  margin-top: 50px;
+  background-image: url(DUCER.webp);
+  background-size: cover;
+  background-position: center;
+  position: absolute;
+  overflow: hidden;
+  left: 60%;
+  text-align: center;
+   }
+
+.ct2:hover::before{
+    transform: translateY(0);
+}
+.ct2::before{
+    content:   "CALCULOS DE DUCTOS Y CAIDAS DE PRESION : cálculo preciso de caídas de presión y al diseño integral de ductos HVAC, asegurando una distribución de aire eficiente, balanceada y conforme a las normas aplicables. Desarrollamos trazos óptimos, selección de velocidades, dimensionamiento de ductería y accesorios, con el objetivo de garantizar el desempeño adecuado de los sistemas de aire acondicionado, ventilación y extracción, optimizando el consumo energético y el confort térmico en cada proyecto..";
+    font-size: 1rem;
+    color: white;
+    background-color: #16456198;
+    position: absolute;
+    inset: 0;
+    display: grid;
+    place-items: center;
+    transform: translateY(100%);
+    transition: 0.3S;
+}
+
+.ct3{
+  width: 600px;
+  height: 300px;
+  margin: 0 auto;
+  margin-top: 50px;
+  background-image: url(SELECCION.png);
+  background-size: cover;
+  background-position: center;
+  position: absolute;
+  overflow: hidden;
+  top: 60%;
+  text-align: center;
+   }
+
+.ct3:hover::before{
+    transform: translateY(0);
+}
+.ct3::before{
+    content:   "SELECCION DE EQUIPOS EXTRACTORES Y DE VENTILACION: Nos dedicamos al cálculo y selección de equipos de extracción y ventilación de todo tipo como principal proveedor Soler & Palau, considerando caudales, caídas de presión, condiciones de operación y normatividad vigente. Diseñamos soluciones eficientes para aplicaciones comerciales, industriales y especiales, garantizando un adecuado control de contaminantes, renovación de aire, seguridad y desempeño óptimo de cada sistema.";
+    font-size: 1rem;
+    color: white;
+    background-color: #16456198;
+    position: absolute;
+    inset: 0;
+    display: grid;
+    place-items: center;
+    transform: translateY(100%);
+    transition: 0.3S;
+}
+
+
+
+
+
+.ct4{
+  width: 600px;
+  height: 300px;
+  margin: 0 auto;
+  margin-top: 50px;
+  background-image: url(tvr.png);
+  background-size: cover;
+  background-position: center;
+  position: absolute;
+  overflow: hidden;
+  top: 60%;
+  left: 60%;
+  text-align: center;
+   }
+
+.ct4:hover::before{
+    transform: translateY(0);
+}
+.ct4::before{
+    content:   "SELECCION DE EQUIPOS DE AIRE ACONDICIONADO: Cálculo y selección de equipos HVAC, incluyendo sistemas VRF, agua helada y expansión directa, así como otras tecnologías de climatización. Realizamos análisis de cargas térmicas, condiciones de operación y requerimientos específicos de cada proyecto, asegurando la correcta selección de equipos eficientes, confiables y alineados con la normatividad vigente y las necesidades del cliente..";
+    font-size: 1rem;
+    color: white;
+    background-color: #16456198;
+    position: absolute;
+    inset: 0;
+    display: grid;
+    place-items: center;
+    transform: translateY(100%);
+    transition: 0.3S;
+}
+
+
+
+
+
+.reserv2{
+   
+    position: relative;
+top: 300px;
+  
+
+}
+.reserv3{
+ position: absolute;
+ left: 39%;
+    top: 110%;
+}
+
+/*ESTILO CSS DE LA PAGINA CONTACTOS*/
+
+.you{
+    width: 100px;
+    height: 100px;
+    position: relative;
+    left: 16%;
+    transition: box-shadow 0.7s ease;
+}
+.you:hover{
+    box-shadow: 0 0 30px rgb(245, 146, 146);
+}
+   
+    .ins{
+    width: 100px;
+    height: 100px;
+    position: relative;
+      left: 70%;
+    transition: box-shadow 0.7s ease;
+}
+.ins:hover{
+    box-shadow: 0 0 30px rgb(251, 169, 218);
+}
+
+.cus{
+    color: white;
+}
+.pc{
+    color: white;
+}
